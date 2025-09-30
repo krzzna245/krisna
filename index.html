@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mochammad Krisna Mehisa - Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #87ceeb 0%, #4fc3f7 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .admin-panel {
+            display: none;
+        }
+        .file-item {
+            animation: slideIn 0.3s ease-out;
+        }
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-r from-sky-400 to-cyan-500 rounded-full flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">K</span>
+                    </div>
+                    <span class="text-xl font-bold text-gray-800">Krisna Mehisa</span>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <a href="#home" class="text-gray-600 hover:text-sky-500 transition duration-300">Beranda</a>
+                    <a href="#about" class="text-gray-600 hover:text-sky-500 transition duration-300">Tentang</a>
+                    <a href="#skills" class="text-gray-600 hover:text-sky-500 transition duration-300">Keahlian</a>
+                    <a href="#gallery" class="text-gray-600 hover:text-sky-500 transition duration-300">Galeri</a>
+                    <a href="#certificates" class="text-gray-600 hover:text-sky-500 transition duration-300">Sertifikat</a>
+                    <a href="#files" class="text-gray-600 hover:text-sky-500 transition duration-300">File</a>
+                    <button onclick="toggleAdmin()" class="bg-sky-500 text-white px-4 py-2 rounded-lg hover:bg-sky-600 transition duration-300">
+                        <i class="fas fa-cog mr-2"></i>Admin
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white py-20">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <div class="mb-8">
+                <div class="w-32 h-32 bg-white rounded-full mx-auto mb-6 flex items-center justify-center shadow-xl">
+                    <img src="Gemini_Generated_Image_sngejsngejsngejs (1).png" alt="Profile Image" class="w-32 h-32 rounded-full object-cover" />
+                </div>
+                
+                <h1 class="text-5xl font-bold mb-4">Mochammad Krisna Mehisa</h1>
+                <p class="text-xl mb-2">Siswa SMK Jurusan RPL</p>
+                <p class="text-lg opacity-90">SMK Krian 1 Sidoarjo</p>
+            </div>
+            <div class="flex justify-center space-x-4">
+                <button class="bg-white text-sky-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300">
+                    <i class="fas fa-download mr-2"></i>Download CV
+                </button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-sky-600 transition duration-300">
+                    <i class="fas fa-envelope mr-2"></i>Kontak
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Tentang Saya</h2>
+                <div class="w-24 h-1 bg-sky-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Profil Singkat</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Saya adalah siswa SMK Krian 1 Sidoarjo jurusan Rekayasa Perangkat Lunak (RPL). 
+                        Memiliki passion yang besar dalam dunia programming dan teknologi. Selalu antusias 
+                        untuk belajar hal-hal baru dalam pengembangan software dan aplikasi.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-graduation-cap text-sky-500 w-6"></i>
+                            <span class="ml-3 text-gray-700">SMK Krian 1 Sidoarjo</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-code text-sky-500 w-6"></i>
+                            <span class="ml-3 text-gray-700">Rekayasa Perangkat Lunak</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-sky-500 w-6"></i>
+                            <span class="ml-3 text-gray-700">Sidoarjo, Jawa Timur</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Statistik</h3>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-sky-500 mb-2">3+</div>
+                            <div class="text-gray-600">Tahun Belajar</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-sky-500 mb-2">10+</div>
+                            <div class="text-gray-600">Project</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-sky-500 mb-2">5+</div>
+                            <div class="text-gray-600">Bahasa Program</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-sky-500 mb-2">100%</div>
+                            <div class="text-gray-600">Semangat</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Keahlian</h2>
+                <div class="w-24 h-1 bg-sky-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-sky-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-html5 text-3xl text-orange-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Frontend Development</h3>
+                        <p class="text-gray-600 mb-4">HTML, CSS, JavaScript, dan framework modern</p>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <span>HTML/CSS</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-sky-500 h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-server text-3xl text-green-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Backend Development</h3>
+                        <p class="text-gray-600 mb-4">PHP, Python, Database Management</p>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <span>PHP/MySQL</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-green-600 h-2 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-mobile-alt text-3xl text-purple-500"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Mobile Development</h3>
+                        <p class="text-gray-600 mb-4">Android Studio, Flutter, React Native</p>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-sm">
+                                <span>Android</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-purple-600 h-2 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Galeri Foto</h2>
+                <div class="w-24 h-1 bg-sky-500 mx-auto"></div>
+            </div>
+            <div id="photoGallery" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Photos will be displayed here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Sertifikat & Penghargaan</h2>
+                <div class="w-24 h-1 bg-sky-500 mx-auto"></div>
+            </div>
+            <div id="certificatesList" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Certificates will be displayed here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Files Section -->
+    <section id="files" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">File & Dokumen</h2>
+                <div class="w-24 h-1 bg-sky-500 mx-auto"></div>
+            </div>
+            <div id="filesList" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Files will be displayed here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Admin Panel -->
+    <div id="adminPanel" class="admin-panel fixed inset-0 bg-black bg-opacity-50 z-50 flex items-center justify-center">
+        <!-- Login Form -->
+        <div id="loginForm" class="bg-white rounded-2xl p-8 max-w-md w-full mx-4">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-bold text-gray-800">Login Admin</h3>
+                <button onclick="toggleAdmin()" class="text-gray-500 hover:text-gray-700">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+            <form id="adminLoginForm" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Username</label>
+                    <input type="text" id="adminUsername" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" placeholder="Masukkan username">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Password</label>
+                    <input type="password" id="adminPassword" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" placeholder="Masukkan password">
+                </div>
+                <button type="submit" class="w-full bg-sky-500 text-white py-3 rounded-lg hover:bg-sky-600 transition duration-300">
+                    <i class="fas fa-sign-in-alt mr-2"></i>Login
+                </button>
+            </form>
+
+        </div>
+
+        <!-- Admin Dashboard -->
+        <div id="adminDashboard" class="bg-white rounded-2xl p-8 max-w-4xl w-full mx-4 max-h-[90vh] overflow-y-auto" style="display: none;">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-bold text-gray-800">Dashboard Admin</h3>
+                <div class="flex space-x-2">
+                    <button onclick="logout()" class="bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition duration-300">
+                        <i class="fas fa-sign-out-alt mr-2"></i>Logout
+                    </button>
+                    <button onclick="toggleAdmin()" class="text-gray-500 hover:text-gray-700">
+                        <i class="fas fa-times text-xl"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tab Navigation -->
+            <div class="flex space-x-4 mb-6 border-b">
+                <button onclick="showTab('profile')" id="profileTab" class="px-4 py-2 border-b-2 border-sky-500 text-sky-500 font-semibold">Edit Profil</button>
+                <button onclick="showTab('homepage')" id="homepageTab" class="px-4 py-2 text-gray-600 hover:text-sky-500">Edit Beranda</button>
+                <button onclick="showTab('gallery')" id="galleryTab" class="px-4 py-2 text-gray-600 hover:text-sky-500">Kelola Galeri</button>
+                <button onclick="showTab('certificates')" id="certificatesTab" class="px-4 py-2 text-gray-600 hover:text-sky-500">Kelola Sertifikat</button>
+                <button onclick="showTab('files')" id="filesTab" class="px-4 py-2 text-gray-600 hover:text-sky-500">Kelola File</button>
+            </div>
+
+            <!-- Profile Edit Tab -->
+            <div id="profileContent" class="tab-content">
+                <h4 class="text-lg font-semibold mb-4">Edit Foto Profil</h4>
+                <div class="mb-6">
+                    <div class="flex items-center space-x-4">
+                        <div id="currentProfilePic" class="w-20 h-20 bg-gray-200 rounded-full flex items-center justify-center">
+                            <i class="fas fa-user text-2xl text-gray-600"></i>
+                        </div>
+                        <div>
+                            <input type="file" id="profilePicInput" accept="image/*" class="mb-2">
+                            <button onclick="uploadProfilePic()" class="bg-sky-500 text-white px-4 py-2 rounded-lg hover:bg-sky-600 transition duration-300">
+                                <i class="fas fa-upload mr-2"></i>Upload Foto
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Homepage Edit Tab -->
+            <div id="homepageContent" class="tab-content" style="display: none;">
+                <form id="homepageEditForm" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Nama Lengkap</label>
+                        <input type="text" id="editFullName" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" value="Mochammad Krisna Mehisa">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Jurusan</label>
+                        <input type="text" id="editMajor" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" value="Siswa SMK Jurusan RPL">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Sekolah</label>
+                        <input type="text" id="editSchool" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" value="SMK Krian 1 Sidoarjo">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Deskripsi Tentang</label>
+                        <textarea id="editAbout" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" rows="4">Saya adalah siswa SMK Krian 1 Sidoarjo jurusan Rekayasa Perangkat Lunak (RPL). Memiliki passion yang besar dalam dunia programming dan teknologi. Selalu antusias untuk belajar hal-hal baru dalam pengembangan software dan aplikasi.</textarea>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" id="editEmail" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" value="krisna@email.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Telepon</label>
+                            <input type="text" id="editPhone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" value="+62 812-3456-7890">
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full bg-sky-500 text-white py-3 rounded-lg hover:bg-sky-600 transition duration-300">
+                        <i class="fas fa-save mr-2"></i>Simpan Perubahan
+                    </button>
+                </form>
+            </div>
+
+            <!-- Gallery Management Tab -->
+            <div id="galleryContent" class="tab-content" style="display: none;">
+                <form id="photoUploadForm" class="space-y-4 mb-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Judul Foto</label>
+                        <input type="text" id="photoTitle" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" placeholder="Masukkan judul foto">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Deskripsi</label>
+                        <textarea id="photoDescription" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" rows="3" placeholder="Deskripsi foto"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Upload Foto</label>
+                        <input type="file" id="photoInput" accept="image/*" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent">
+                    </div>
+                    <button type="submit" class="w-full bg-sky-500 text-white py-3 rounded-lg hover:bg-sky-600 transition duration-300">
+                        <i class="fas fa-upload mr-2"></i>Upload Foto
+                    </button>
+                </form>
+                <div>
+                    <h4 class="font-semibold text-gray-800 mb-3">Foto yang Diupload:</h4>
+                    <div id="adminPhotosList" class="grid grid-cols-2 gap-4 max-h-60 overflow-y-auto">
+                        <!-- Admin photos list -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certificates Management Tab -->
+            <div id="certificatesContent" class="tab-content" style="display: none;">
+                <form id="certificateUploadForm" class="space-y-4 mb-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Nama Sertifikat</label>
+                        <input type="text" id="certificateName" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" placeholder="Masukkan nama sertifikat">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Penerbit</label>
+                        <input type="text" id="certificateIssuer" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" placeholder="Nama institusi/organisasi penerbit">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Tanggal Terbit</label>
+                        <input type="date" id="certificateDate" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Deskripsi</label>
+                        <textarea id="certificateDescription" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" rows="3" placeholder="Deskripsi sertifikat"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Upload Gambar Sertifikat</label>
+                        <input type="file" id="certificateInput" accept="image/*" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent">
+                    </div>
+                    <button type="submit" class="w-full bg-sky-500 text-white py-3 rounded-lg hover:bg-sky-600 transition duration-300">
+                        <i class="fas fa-upload mr-2"></i>Upload Sertifikat
+                    </button>
+                </form>
+                <div>
+                    <h4 class="font-semibold text-gray-800 mb-3">Sertifikat yang Diupload:</h4>
+                    <div id="adminCertificatesList" class="grid grid-cols-2 gap-4 max-h-60 overflow-y-auto">
+                        <!-- Admin certificates list -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Files Management Tab -->
+            <div id="filesContent" class="tab-content" style="display: none;">
+                <form id="uploadForm" class="space-y-4 mb-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Nama File</label>
+                        <input type="text" id="fileName" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" placeholder="Masukkan nama file">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Deskripsi</label>
+                        <textarea id="fileDescription" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent" rows="3" placeholder="Deskripsi file"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Upload File</label>
+                        <input type="file" id="fileInput" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-transparent">
+                    </div>
+                    <button type="submit" class="w-full bg-sky-500 text-white py-3 rounded-lg hover:bg-sky-600 transition duration-300">
+                        <i class="fas fa-upload mr-2"></i>Upload File
+                    </button>
+                </form>
+                <div>
+                    <h4 class="font-semibold text-gray-800 mb-3">File yang Diupload:</h4>
+                    <div id="adminFilesList" class="space-y-2 max-h-40 overflow-y-auto">
+                        <!-- Admin files list -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Mochammad Krisna Mehisa</h3>
+                    <p class="text-gray-400">Siswa SMK jurusan RPL yang passionate dalam dunia teknologi dan programming.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Kontak</h3>
+                    <div class="space-y-2 text-gray-400">
+                        <p><i class="fas fa-envelope mr-2"></i>krisna@email.com</p>
+                        <p><i class="fas fa-phone mr-2"></i>+62 812-3456-7890</p>
+                        <p><i class="fas fa-map-marker-alt mr-2"></i>Sidoarjo, Jawa Timur</p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Social Media</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-github text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                            <i class="fab fa-linkedin text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Mochammad Krisna Mehisa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // File storage (in real app, this would be a database)
+        let uploadedFiles = [
+            {
+                id: 1,
+                name: "CV Mochammad Krisna Mehisa",
+                description: "Curriculum Vitae terbaru",
+                type: "pdf",
+                uploadDate: "2024-01-15"
+            },
+            {
+                id: 2,
+                name: "Portfolio Project",
+                description: "Kumpulan project yang telah dikerjakan",
+                type: "zip",
+                uploadDate: "2024-01-10"
+            }
+        ];
+
+        // Photo gallery storage
+        let uploadedPhotos = [
+            {
+                id: 1,
+                title: "Project Coding",
+                description: "Sedang mengerjakan project web development",
+                imageUrl: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23f0f9ff'/%3E%3Ctext x='200' y='150' text-anchor='middle' font-family='Arial' font-size='16' fill='%23075985'%3ECoding Session%3C/text%3E%3C/svg%3E",
+                uploadDate: "2024-01-20"
+            },
+            {
+                id: 2,
+                title: "Presentasi Project",
+                description: "Presentasi hasil project di depan kelas",
+                imageUrl: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23ecfdf5'/%3E%3Ctext x='200' y='150' text-anchor='middle' font-family='Arial' font-size='16' fill='%23065f46'%3EPresentation%3C/text%3E%3C/svg%3E",
+                uploadDate: "2024-01-18"
+            }
+        ];
+
+        // Certificates storage
+        let uploadedCertificates = [
+            {
+                id: 1,
+                name: "Sertifikat Pemograman Java",
+                issuer: "Dicoding Indonesia",
+                date: "2025-09-26",
+                description: "Sertifikat kelulusan kursus Belajar Dasar Pemrograman jAVA",
+                imageUrl: "data:SERTIFIKAT.PNG"
+            },
+            {
+                id: 2,
+                name: "Sertifikat JavaScript Fundamentals",
+                issuer: "Progate",
+                date: "2023-12-20",
+                description: "Sertifikat penyelesaian course JavaScript Fundamentals",
+                imageUrl: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Crect width='400' height='300' fill='%23dbeafe' stroke='%233b82f6' stroke-width='4'/%3E%3Ctext x='200' y='80' text-anchor='middle' font-family='Arial' font-size='18' font-weight='bold' fill='%231e40af'%3ECERTIFICATE%3C/text%3E%3Ctext x='200' y='120' text-anchor='middle' font-family='Arial' font-size='14' fill='%231e40af'%3EJavaScript Fundamentals%3C/text%3E%3Ctext x='200' y='160' text-anchor='middle' font-family='Arial' font-size='12' fill='%231e40af'%3EProgate%3C/text%3E%3Ctext x='200' y='200' text-anchor='middle' font-family='Arial' font-size='10' fill='%231e40af'%3E2023%3C/text%3E%3C/svg%3E"
+            }
+        ];
+
+        // Admin credentials and state
+        const adminCredentials = {
+            username: 'astroo',
+            password: '123'
+        };
+        let isLoggedIn = false;
+
+        // Profile data
+        let profileData = {
+            fullName: 'Mochammad Krisna Mehisa',
+            major: 'Siswa SMK Jurusan RPL',
+            school: 'SMK Krian 1 Sidoarjo',
+            about: 'Saya adalah siswa SMK Krian 1 Sidoarjo jurusan Rekayasa Perangkat Lunak (RPL). Memiliki passion yang besar dalam dunia programming dan teknologi. Selalu antusias untuk belajar hal-hal baru dalam pengembangan software dan aplikasi.',
+            email: 'krisna@email.com',
+            phone: '+62 812-3456-7890',
+            profilePic: null
+        };
+
+        // Toggle admin panel
+        function toggleAdmin() {
+            const panel = document.getElementById('adminPanel');
+            if (panel.style.display === 'flex') {
+                panel.style.display = 'none';
+                resetAdminPanel();
+            } else {
+                panel.style.display = 'flex';
+                if (isLoggedIn) {
+                    showDashboard();
+                } else {
+                    showLogin();
+                }
+            }
+        }
+
+        // Reset admin panel to login state
+        function resetAdminPanel() {
+            document.getElementById('loginForm').style.display = 'block';
+            document.getElementById('adminDashboard').style.display = 'none';
+        }
+
+        // Show login form
+        function showLogin() {
+            document.getElementById('loginForm').style.display = 'block';
+            document.getElementById('adminDashboard').style.display = 'none';
+        }
+
+        // Show dashboard
+        function showDashboard() {
+            document.getElementById('loginForm').style.display = 'none';
+            document.getElementById('adminDashboard').style.display = 'block';
+            showTab('profile');
+        }
+
+        // Handle admin login
+        document.getElementById('adminLoginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const username = document.getElementById('adminUsername').value;
+            const password = document.getElementById('adminPassword').value;
+
+            if (username === adminCredentials.username && password === adminCredentials.password) {
+                isLoggedIn = true;
+                showDashboard();
+                document.getElementById('adminUsername').value = '';
+                document.getElementById('adminPassword').value = '';
+            } else {
+                alert('Username atau password salah!');
+            }
+        });
+
+        // Logout function
+        function logout() {
+            isLoggedIn = false;
+            showLogin();
+        }
+
+        // Show tab content
+        function showTab(tabName) {
+            // Hide all tab contents
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.style.display = 'none';
+            });
+
+            // Remove active class from all tabs
+            document.querySelectorAll('[id$="Tab"]').forEach(tab => {
+                tab.className = 'px-4 py-2 text-gray-600 hover:text-sky-500';
+            });
+
+            // Show selected tab content
+            document.getElementById(tabName + 'Content').style.display = 'block';
+
+            // Add active class to selected tab
+            document.getElementById(tabName + 'Tab').className = 'px-4 py-2 border-b-2 border-sky-500 text-sky-500 font-semibold';
+        }
+
+        // Upload profile picture
+        function uploadProfilePic() {
+            const fileInput = document.getElementById('profilePicInput');
+            const file = fileInput.files[0];
+
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const imageUrl = e.target.result;
+                    profileData.profilePic = imageUrl;
+                    
+                    // Update profile picture display in admin
+                    document.getElementById('currentProfilePic').innerHTML = `<img src="${imageUrl}" class="w-20 h-20 rounded-full object-cover">`;
+                    
+                    // Update profile picture in hero section
+                    const heroProfilePic = document.querySelector('#home .w-32.h-32');
+                    heroProfilePic.innerHTML = `<img src="${imageUrl}" class="w-32 h-32 rounded-full object-cover">`;
+                    
+                    alert('Foto profil berhasil diupload!');
+                };
+                reader.readAsDataURL(file);
+            } else {
+                alert('Pilih file gambar terlebih dahulu!');
+            }
+        }
+
+        // Handle homepage edit form
+        document.getElementById('homepageEditForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            profileData.fullName = document.getElementById('editFullName').value;
+            profileData.major = document.getElementById('editMajor').value;
+            profileData.school = document.getElementById('editSchool').value;
+            profileData.about = document.getElementById('editAbout').value;
+            profileData.email = document.getElementById('editEmail').value;
+            profileData.phone = document.getElementById('editPhone').value;
+
+            // Update homepage content
+            updateHomepageContent();
+            
+            alert('Perubahan berhasil disimpan!');
+        });
+
+        // Update homepage content with new data
+        function updateHomepageContent() {
+            // Update hero section
+            document.querySelector('#home h1').textContent = profileData.fullName;
+            document.querySelector('#home p:first-of-type').textContent = profileData.major;
+            document.querySelector('#home p:last-of-type').textContent = profileData.school;
+
+            // Update navigation title
+            document.querySelector('nav .text-xl.font-bold').textContent = profileData.fullName.split(' ')[0] + ' ' + profileData.fullName.split(' ')[profileData.fullName.split(' ').length - 1];
+
+            // Update about section
+            document.querySelector('#about p.leading-relaxed').textContent = profileData.about;
+            document.querySelector('#about .space-y-3 span:first-of-type').textContent = profileData.school;
+
+            // Update footer
+            document.querySelector('footer h3').textContent = profileData.fullName;
+            const footerContacts = document.querySelectorAll('footer .text-gray-400 p');
+            footerContacts[0].innerHTML = `<i class="fas fa-envelope mr-2"></i>${profileData.email}`;
+            footerContacts[1].innerHTML = `<i class="fas fa-phone mr-2"></i>${profileData.phone}`;
+        }
+
+        // Get file icon based on type
+        function getFileIcon(type) {
+            const icons = {
+                pdf: 'fas fa-file-pdf text-red-500',
+                doc: 'fas fa-file-word text-blue-500',
+                docx: 'fas fa-file-word text-blue-500',
+                zip: 'fas fa-file-archive text-yellow-500',
+                jpg: 'fas fa-file-image text-green-500',
+                jpeg: 'fas fa-file-image text-green-500',
+                png: 'fas fa-file-image text-green-500',
+                default: 'fas fa-file text-gray-500'
+            };
+            return icons[type] || icons.default;
+        }
+
+        // Display files in public section
+        function displayFiles() {
+            const filesList = document.getElementById('filesList');
+            filesList.innerHTML = '';
+
+            uploadedFiles.forEach(file => {
+                const fileCard = document.createElement('div');
+                fileCard.className = 'bg-gray-50 p-6 rounded-xl hover:shadow-lg transition duration-300 file-item';
+                fileCard.innerHTML = `
+                    <div class="flex items-start space-x-4">
+                        <div class="flex-shrink-0">
+                            <i class="${getFileIcon(file.type)} text-3xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="font-semibold text-gray-800 mb-2">${file.name}</h3>
+                            <p class="text-gray-600 text-sm mb-3">${file.description}</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs text-gray-500">Upload: ${file.uploadDate}</span>
+                                <button class="bg-sky-500 text-white px-4 py-2 rounded-lg text-sm hover:bg-sky-600 transition duration-300">
+                                    <i class="fas fa-download mr-1"></i>Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                filesList.appendChild(fileCard);
+            });
+        }
+
+        // Display files in admin panel
+        function displayAdminFiles() {
+            const adminFilesList = document.getElementById('adminFilesList');
+            adminFilesList.innerHTML = '';
+
+            uploadedFiles.forEach(file => {
+                const fileItem = document.createElement('div');
+                fileItem.className = 'flex justify-between items-center p-2 bg-gray-50 rounded';
+                fileItem.innerHTML = `
+                    <span class="text-sm text-gray-700">${file.name}</span>
+                    <button onclick="deleteFile(${file.id})" class="text-red-500 hover:text-red-700">
+                        <i class="fas fa-trash text-sm"></i>
+                    </button>
+                `;
+                adminFilesList.appendChild(fileItem);
+            });
+        }
+
+        // Handle file upload
+        document.getElementById('uploadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const fileName = document.getElementById('fileName').value;
+            const fileDescription = document.getElementById('fileDescription').value;
+            const fileInput = document.getElementById('fileInput');
+            
+            if (!fileName || !fileDescription || !fileInput.files[0]) {
+                alert('Mohon lengkapi semua field!');
+                return;
+            }
+
+            const file = fileInput.files[0];
+            const fileExtension = file.name.split('.').pop().toLowerCase();
+            
+            const newFile = {
+                id: Date.now(),
+                name: fileName,
+                description: fileDescription,
+                type: fileExtension,
+                uploadDate: new Date().toISOString().split('T')[0]
+            };
+
+            uploadedFiles.push(newFile);
+            
+            // Reset form
+            document.getElementById('uploadForm').reset();
+            
+            // Update displays
+            displayFiles();
+            displayAdminFiles();
+            
+            alert('File berhasil diupload!');
+        });
+
+        // Delete file
+        function deleteFile(id) {
+            if (confirm('Yakin ingin menghapus file ini?')) {
+                uploadedFiles = uploadedFiles.filter(file => file.id !== id);
+                displayFiles();
+                displayAdminFiles();
+            }
+        }
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Display photos in public gallery
+        function displayPhotos() {
+            const photoGallery = document.getElementById('photoGallery');
+            photoGallery.innerHTML = '';
+
+            uploadedPhotos.forEach(photo => {
+                const photoCard = document.createElement('div');
+                photoCard.className = 'bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 file-item';
+                photoCard.innerHTML = `
+                    <div class="aspect-w-16 aspect-h-12">
+                        <img src="${photo.imageUrl}" alt="${photo.title}" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-gray-800 mb-2">${photo.title}</h3>
+                        <p class="text-gray-600 text-sm mb-3">${photo.description}</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs text-gray-500">Upload: ${photo.uploadDate}</span>
+                            <button onclick="viewPhoto('${photo.imageUrl}', '${photo.title}')" class="bg-sky-500 text-white px-4 py-2 rounded-lg text-sm hover:bg-sky-600 transition duration-300">
+                                <i class="fas fa-eye mr-1"></i>Lihat
+                            </button>
+                        </div>
+                    </div>
+                `;
+                photoGallery.appendChild(photoCard);
+            });
+        }
+
+        // Display photos in admin panel
+        function displayAdminPhotos() {
+            const adminPhotosList = document.getElementById('adminPhotosList');
+            adminPhotosList.innerHTML = '';
+
+            uploadedPhotos.forEach(photo => {
+                const photoItem = document.createElement('div');
+                photoItem.className = 'relative bg-gray-50 rounded-lg overflow-hidden';
+                photoItem.innerHTML = `
+                    <img src="${photo.imageUrl}" alt="${photo.title}" class="w-full h-24 object-cover">
+                    <div class="absolute top-2 right-2">
+                        <button onclick="deletePhoto(${photo.id})" class="bg-red-500 text-white p-1 rounded-full hover:bg-red-600 transition duration-300">
+                            <i class="fas fa-trash text-xs"></i>
+                        </button>
+                    </div>
+                    <div class="p-2">
+                        <p class="text-xs text-gray-700 font-medium truncate">${photo.title}</p>
+                    </div>
+                `;
+                adminPhotosList.appendChild(photoItem);
+            });
+        }
+
+        // Handle photo upload
+        document.getElementById('photoUploadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const photoTitle = document.getElementById('photoTitle').value;
+            const photoDescription = document.getElementById('photoDescription').value;
+            const photoInput = document.getElementById('photoInput');
+            
+            if (!photoTitle || !photoDescription || !photoInput.files[0]) {
+                alert('Mohon lengkapi semua field!');
+                return;
+            }
+
+            const file = photoInput.files[0];
+            const reader = new FileReader();
+            
+            reader.onload = function(e) {
+                const newPhoto = {
+                    id: Date.now(),
+                    title: photoTitle,
+                    description: photoDescription,
+                    imageUrl: e.target.result,
+                    uploadDate: new Date().toISOString().split('T')[0]
+                };
+
+                uploadedPhotos.push(newPhoto);
+                
+                // Reset form
+                document.getElementById('photoUploadForm').reset();
+                
+                // Update displays
+                displayPhotos();
+                displayAdminPhotos();
+                
+                alert('Foto berhasil diupload!');
+            };
+            
+            reader.readAsDataURL(file);
+        });
+
+        // Delete photo
+        function deletePhoto(id) {
+            if (confirm('Yakin ingin menghapus foto ini?')) {
+                uploadedPhotos = uploadedPhotos.filter(photo => photo.id !== id);
+                displayPhotos();
+                displayAdminPhotos();
+            }
+        }
+
+        // View photo in modal
+        function viewPhoto(imageUrl, title) {
+            const modal = document.createElement('div');
+            modal.className = 'fixed inset-0 bg-black bg-opacity-75 z-50 flex items-center justify-center p-4';
+            modal.innerHTML = `
+                <div class="max-w-4xl max-h-full bg-white rounded-lg overflow-hidden">
+                    <div class="flex justify-between items-center p-4 border-b">
+                        <h3 class="text-lg font-semibold">${title}</h3>
+                        <button onclick="this.closest('.fixed').remove()" class="text-gray-500 hover:text-gray-700">
+                            <i class="fas fa-times text-xl"></i>
+                        </button>
+                    </div>
+                    <div class="p-4">
+                        <img src="${imageUrl}" alt="${title}" class="max-w-full max-h-96 mx-auto">
+                    </div>
+                </div>
+            `;
+            document.body.appendChild(modal);
+            
+            // Close modal when clicking outside
+            modal.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    modal.remove();
+                }
+            });
+        }
+
+        // Display certificates in public section
+        function displayCertificates() {
+            const certificatesList = document.getElementById('certificatesList');
+            certificatesList.innerHTML = '';
+
+            uploadedCertificates.forEach(certificate => {
+                const certificateCard = document.createElement('div');
+                certificateCard.className = 'bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300 file-item';
+                certificateCard.innerHTML = `
+                    <div class="aspect-w-16 aspect-h-12">
+                        <img src="SERTIFIKAT.PNG" alt="${certificate.name}" class="w-full h-48 object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-certificate text-yellow-500 mr-2"></i>
+                            <h3 class="font-semibold text-gray-800">${certificate.name}</h3>
+                        </div>
+                        <p class="text-sky-600 text-sm font-medium mb-2">${certificate.issuer}</p>
+                        <p class="text-gray-600 text-sm mb-3">${certificate.description}</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs text-gray-500">Terbit: ${certificate.date}</span>
+                            <button onclick="viewCertificate('SERTIFIKAT.PNG', '${certificate.name}')" class="bg-sky-500 text-white px-4 py-2 rounded-lg text-sm hover:bg-sky-600 transition duration-300">
+                                <i class="fas fa-eye mr-1"></i>Lihat
+                            </button>
+                        </div>
+                    </div>
+                `;
+                certificatesList.appendChild(certificateCard);
+            });
+        }
+
+        // Display certificates in admin panel
+        function displayAdminCertificates() {
+            const adminCertificatesList = document.getElementById('adminCertificatesList');
+            adminCertificatesList.innerHTML = '';
+
+            uploadedCertificates.forEach(certificate => {
+                const certificateItem = document.createElement('div');
+                certificateItem.className = 'relative bg-gray-50 rounded-lg overflow-hidden';
+                certificateItem.innerHTML = `
+                    <img src="${certificate.imageUrl}" alt="${certificate.name}" class="w-full h-24 object-cover">
+                    <div class="absolute top-2 right-2">
+                        <button onclick="deleteCertificate(${certificate.id})" class="bg-red-500 text-white p-1 rounded-full hover:bg-red-600 transition duration-300">
+                            <i class="fas fa-trash text-xs"></i>
+                        </button>
+                    </div>
+                    <div class="p-2">
+                        <p class="text-xs text-gray-700 font-medium truncate">${certificate.name}</p>
+                        <p class="text-xs text-gray-500 truncate">${certificate.issuer}</p>
+                    </div>
+                `;
+                adminCertificatesList.appendChild(certificateItem);
+            });
+        }
+
+        // Handle certificate upload
+        document.getElementById('certificateUploadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const certificateName = document.getElementById('certificateName').value;
+            const certificateIssuer = document.getElementById('certificateIssuer').value;
+            const certificateDate = document.getElementById('certificateDate').value;
+            const certificateDescription = document.getElementById('certificateDescription').value;
+            const certificateInput = document.getElementById('certificateInput');
+            
+            if (!certificateName || !certificateIssuer || !certificateDate || !certificateDescription || !certificateInput.files[0]) {
+                alert('Mohon lengkapi semua field!');
+                return;
+            }
+
+            const file = certificateInput.files[0];
+            const reader = new FileReader();
+            
+            reader.onload = function(e) {
+                const newCertificate = {
+                    id: Date.now(),
+                    name: certificateName,
+                    issuer: certificateIssuer,
+                    date: certificateDate,
+                    description: certificateDescription,
+                    imageUrl: e.target.result
+                };
+
+                uploadedCertificates.push(newCertificate);
+                
+                // Reset form
+                document.getElementById('certificateUploadForm').reset();
+                
+                // Update displays
+                displayCertificates();
+                displayAdminCertificates();
+                
+                alert('Sertifikat berhasil diupload!');
+            };
+            
+            reader.readAsDataURL(file);
+        });
+
+        // Delete certificate
+        function deleteCertificate(id) {
+            if (confirm('Yakin ingin menghapus sertifikat ini?')) {
+                uploadedCertificates = uploadedCertificates.filter(certificate => certificate.id !== id);
+                displayCertificates();
+                displayAdminCertificates();
+            }
+        }
+
+        // View certificate in modal
+        function viewCertificate(imageUrl, name) {
+            const modal = document.createElement('div');
+            modal.className = 'fixed inset-0 bg-black bg-opacity-75 z-50 flex items-center justify-center p-4';
+            modal.innerHTML = `
+                <div class="max-w-4xl max-h-full bg-white rounded-lg overflow-hidden">
+                    <div class="flex justify-between items-center p-4 border-b">
+                        <h3 class="text-lg font-semibold">${name}</h3>
+                        <button onclick="this.closest('.fixed').remove()" class="text-gray-500 hover:text-gray-700">
+                            <i class="fas fa-times text-xl"></i>
+                        </button>
+                    </div>
+                    <div class="p-4">
+                        <img src="${imageUrl}" alt="${name}" class="max-w-full max-h-96 mx-auto">
+                    </div>
+                </div>
+            `;
+            document.body.appendChild(modal);
+            
+            // Close modal when clicking outside
+            modal.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    modal.remove();
+                }
+            });
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            displayFiles();
+            displayAdminFiles();
+            displayPhotos();
+            displayAdminPhotos();
+            displayCertificates();
+            displayAdminCertificates();
+        });
+
+        // Close admin panel when clicking outside
+        document.getElementById('adminPanel').addEventListener('click', function(e) {
+            if (e.target === this) {
+                toggleAdmin();
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98516af0e50afdfa',t:'MTc1ODg3NTYyMC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+
+
